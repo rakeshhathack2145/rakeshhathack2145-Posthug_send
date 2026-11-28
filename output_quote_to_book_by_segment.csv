@@ -1,0 +1,9 @@
+device,account_type,quoted,booked,quote_to_book_pct
+mobile,insurance_carrier,32,7,21.9
+desktop,government,42,12,28.6
+mobile,government,17,5,29.4
+mobile,enterprise,187,58,31.0
+mobile,relocation_company,54,17,31.5
+desktop,relocation_company,183,75,41.0
+desktop,enterprise,458,200,43.7
+desktop,insurance_carrier,111,56,50.5
